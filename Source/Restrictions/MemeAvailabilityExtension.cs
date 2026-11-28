@@ -10,6 +10,6 @@ public class MemeAvailabilityExtension : DefModExtension
     /// <summary>Every listed project must be finished.</summary>
     public List<ResearchProjectDef>? requiredResearch;
 
-    /// <summary>Every project with these def names must be finished; for projects generated after cross-references resolve, such as Node Research's.</summary>
+    /// <summary>Every project with these def names must be finished; for generated projects such as Node Research's.</summary>
     public List<string>? requiredResearchDefNames;
 }

@@ -6,10 +6,7 @@ using IdeologyReformation.Reform;
 
 namespace IdeologyReformation.Patches;
 
-/// <summary>
-/// The reform dialog copies the original ideoligion over the working one before opening the meme picker.
-/// Keeps the cosmetic edits made so far through that copy; the mod's own Reset still discards them.
-/// </summary>
+/// <summary>Keeps cosmetic edits when the reform dialog copies the original ideoligion back before opening the meme picker; Reset still discards them.</summary>
 [HarmonyPatch(typeof(Ideo), nameof(Ideo.CopyTo))]
 internal static class ReformCosmeticPreservationPatch
 {

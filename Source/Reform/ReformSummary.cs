@@ -64,8 +64,7 @@ internal sealed class ReformSummary
                 continue;
             }
 
-            // A replacement produces both an added and removed card. For a
-            // single-value issue, display only the value that survives the reform.
+            // For a single-value issue, shows only the value that survives the reform.
             Precept card = issue != null && !issue.allowMultiplePrecepts
                 ? workingPrecepts.LastOrDefault(precept => precept.def.issue == issue) ?? candidate
                 : candidate;
@@ -113,8 +112,7 @@ internal sealed class ReformSummary
             return;
         }
 
-        // Prefer the post-change card. Fall back to the opening card when the
-        // deliberate action removed an object without replacing it.
+        // Falls back to the opening card when the object was removed without a replacement.
         summary.PrimaryPreceptCards.AddRange(added.Where(p => IsPrimaryPrecept(selected, p)));
         if (summary.PrimaryPreceptCards.Count == 0)
         {

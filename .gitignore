@@ -5,7 +5,6 @@ Source/obj/
 *.suo
 *.pdb
 
-# Local build files and agent notes, kept on disk but never tracked
 Directory.Build.props
 Directory.Build.targets
 *.slnx
