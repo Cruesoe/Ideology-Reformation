@@ -10,7 +10,7 @@ public sealed class IdeologyReformationMod : Mod
 
     public IdeologyReformationMod(ModContentPack content) : base(content)
     {
-        new Harmony(HarmonyId).PatchAll();
+        new Harmony(HarmonyId).PatchAll(typeof(IdeologyReformationMod).Assembly);
         ReflectionSupport.EnsureFieldLookupsResolved();
         FluidIdeologyDescriptionPatch.ApplyAfterLoading();
 #if DEBUG

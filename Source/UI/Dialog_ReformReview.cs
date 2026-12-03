@@ -84,8 +84,7 @@ internal sealed class Dialog_ReformReview : Window
         return height;
     }
 
-    // Cards already show what the primary/consequence objects are; only fall back to
-    // a text line when a section has nothing to show a card for.
+    // Text line for a section with no cards.
     private static string EmptyStateText<T>(IReadOnlyCollection<T> cards, string emptyFallback)
     {
         return cards.Count == 0 ? emptyFallback : string.Empty;

@@ -56,7 +56,6 @@ internal static class ReformEditorButtonPatch
         TooltipHandler.TipRegion(rect, "IR_LockedObjectTip".Translate(__state.SelectedObject.Label));
     }
 
-    // Rebuilds the translated button labels when the active language changes.
     private static void RefreshLabels()
     {
         if (labelsLanguage == LanguageDatabase.activeLanguage && randomizeLabels.Count > 0)

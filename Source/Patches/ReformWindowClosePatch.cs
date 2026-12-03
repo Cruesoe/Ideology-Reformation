@@ -5,7 +5,6 @@ using IdeologyReformation.Reform;
 
 namespace IdeologyReformation.Patches;
 
-/// <summary>Ends the reform session when its dialog closes.</summary>
 [HarmonyPatch(typeof(Window), nameof(Window.PostClose))]
 internal static class ReformWindowClosePatch
 {

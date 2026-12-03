@@ -1,12 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-  Curated research gates for Alpha Memes 1.6.
-
-  Only beliefs with a direct technological dependency are gated. Cultural,
-  ethical and spiritual Alpha Memes remain unrestricted. Gates that need
-  Biotech or Progression: Agriculture are in Mods/AlphaMemesBiotech and
-  Mods/AlphaMemesProgressionAgriculture.
--->
+<!-- Gates needing Biotech or Progression: Agriculture are in Mods/AlphaMemesBiotech and Mods/AlphaMemesProgressionAgriculture. -->
 <Patch>
   <Operation Class="PatchOperationAddModExtension">
     <xpath>Defs/MemeDef[defName="AM_GauranlenSupremacy" or defName="AM_BiologicalCorruptors"]</xpath>
