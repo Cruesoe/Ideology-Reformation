@@ -11,3 +11,7 @@ Every reform is reviewed before development points are spent, and can be reset b
 Some memes are unlocked through research, such as Transhumanist after Biosculpting. Locked memes are greyed out with their requirement in a tooltip, research projects list the memes they unlock, and the reform-ready letter names memes that have become available since the last one.
 
 Fixed ideoligions keep vanilla behavior.
+
+## Discord
+
+Questions, bug reports and suggestions are welcome on [Discord](https://discord.gg/3Sfwq5C7np).
