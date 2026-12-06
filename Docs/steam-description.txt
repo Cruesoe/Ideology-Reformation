@@ -18,3 +18,6 @@ Ideology Reformation makes Fluid ideoligion reforms smaller, clearer and more me
 [h2]Compatibility[/h2]
 Works with Alpha Memes, Vanilla Ideology Expanded, Vanilla Vehicles Expanded, Vanilla Genetics Expanded, and the Biotech, Anomaly and Odyssey memes. With Xenotype And Ideology Buttons TitleScreen, every meme can be picked in its main-menu Ideology creator.
 Safe to add to an existing save.
+
+[h2]Discord[/h2]
+Questions, bug reports and suggestions are welcome on [url=https://discord.gg/3Sfwq5C7np]Discord[/url].
