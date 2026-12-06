@@ -23,7 +23,6 @@ internal static class ReflectionSupport
         return field!;
     }
 
-    // Runs the field lookups at load so a missing field is reported at startup.
     public static void EnsureFieldLookupsResolved()
     {
         RuntimeHelpers.RunClassConstructor(typeof(MemePreservationPatches).TypeHandle);

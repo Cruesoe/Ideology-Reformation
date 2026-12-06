@@ -1,23 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-  Data-driven meme gates for Ideology Reformation.
-
-  A gate is attached to each MemeDef through MemeAvailabilityExtension. To
-  rebalance an unlock, edit only this file; no C# rebuild is required.
-
-  Supported fields:
-    requiredResearch Every listed ResearchProjectDef must be finished.
-    requiredResearchDefNames
-                     Every project named here must be finished. Use this for
-                     research defs generated after XML cross-reference resolution.
-
-  Any field can be used alone. When several are present, every requirement
-  must be met. Other mods can use the same extension on their own MemeDefs.
--->
 <Patch>
-
-  <!-- Research-driven beliefs. -->
-
   <Operation Class="PatchOperationAddModExtension">
     <xpath>Defs/MemeDef[defName="HighLife"]</xpath>
     <value><li Class="IdeologyReformation.Restrictions.MemeAvailabilityExtension"><requiredResearch><li>PsychoidBrewing</li></requiredResearch></li></value>
@@ -46,7 +28,4 @@
     <xpath>Defs/MemeDef[defName="Transhumanist"]</xpath>
     <value><li Class="IdeologyReformation.Restrictions.MemeAvailabilityExtension"><requiredResearch><li>Biosculpting</li></requiredResearch></li></value>
   </Operation>
-
-  <!-- Expansion memes are gated in Mods/<Expansion>, loaded only with that DLC. -->
-
 </Patch>
